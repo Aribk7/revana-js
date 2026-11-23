@@ -1,6 +1,6 @@
 # Revana for JavaScript and TypeScript
 
-The official Node.js / TypeScript SDK and CLI for [Revana](https://revana.si): one API key for 200+ AI image, video, music and chat models, including Seedance 2.5, Veo 3.1, Kling, Hailuo, Wan, Nano Banana Pro, GPT Image and Flux.
+The official Node.js / TypeScript SDK and CLI for [Revana](https://revana.si): one AI API for video, image, music and chat models: one API key for 200+ models, including Seedance 2.5, Veo 3.1, Kling, Hailuo, Wan, Nano Banana Pro, GPT Image and Flux. If a provider route fails, the same model runs on another route; the model you asked for never changes. A failed generation is never charged.
 
 Each request goes to the cheapest working provider first and falls back automatically when one fails. You're charged once for the result, and failed generations cost $0. Prices for every model are listed at [revana.si/pricing](https://revana.si/pricing).
 

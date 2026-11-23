@@ -1,10 +1,10 @@
 /**
- * Revana: one API key for 200+ image, video, music and chat models.
+ * Revana: one AI API for video, image, music and chat models (200+ models, one API key).
  * https://revana.si · API reference: https://revana.si/openapi.json
  */
 
 export const DEFAULT_BASE_URL = "https://api.revana.si";
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export type GenerationStatus = "queued" | "running" | "succeeded" | "failed";
 

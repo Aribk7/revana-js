@@ -15,7 +15,7 @@ import {
   VERSION,
 } from "./index.js";
 
-const HELP = `revana ${VERSION}: one API key for 200+ image, video and music models (https://revana.si)
+const HELP = `revana ${VERSION}: one AI API for video, image, music and chat models (https://revana.si)
 
 Usage:
   revana models [search]              List models with prices (no key needed)
