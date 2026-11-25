@@ -1,6 +1,6 @@
 # Revana for JavaScript and TypeScript
 
-The official Node.js / TypeScript SDK and CLI for [Revana](https://revana.si): one AI API for video, image, music and chat models: one API key for 200+ models, including Seedance 2.5, Veo 3.1, Kling, Hailuo, Wan, Nano Banana Pro, GPT Image and Flux. If a provider route fails, the same model runs on another route; the model you asked for never changes. A failed generation is never charged.
+The official Node.js / TypeScript SDK and CLI for [Revana](https://revana.si): one AI API for video, image, music and chat models: one API key for 200+ models, including Seedance 2.5, MAGI 2, Veo 3.1, Kling, Hailuo, Wan, Nano Banana Pro, GPT Image and Flux. If a provider route fails, the same model runs on another route; the model you asked for never changes. A failed generation is never charged.
 
 Each request goes to the cheapest working provider first and falls back automatically when one fails. You're charged once for the result, and failed generations cost $0. Prices for every model are listed at [revana.si/pricing](https://revana.si/pricing).
 
@@ -72,6 +72,18 @@ const bytes = await revana.generations.download(clip.id);
 ```
 
 Uploads are free, and the returned URL works for 14 days.
+
+## Newest models
+
+Every model is listed, with live prices, by `models.list()` and at [revana.si/models](https://revana.si/models). Added lately:
+
+| Model id | What it makes | Added |
+| --- | --- | --- |
+| `magi-2` | Sand AI's MAGI 2: 4-30 s of 1080p video with sound, from text, a first and last frame, or reference images, videos and audio | 2026-11-25 |
+| `kling-image-4.0` | Kuaishou's Kling Image 4.0: pictures and edits at 2K, 4K or 8K | 2026-11-18 |
+| `mai-image-2.7`, `mai-image-2.7-flash` | Microsoft's MAI Image 2.7 and its low-cost Flash: pictures and edits at 1K or 2K | 2026-11-18 |
+| `elevenlabs-voice-changer` | ElevenLabs voice changer: a recording back in another voice, same words and timing | 2026-11-18 |
+| `seedance-2.5-flash` | The light, low-cost Seedance 2.5: 4-30 s at 480p or 720p with sound | 2026-11-16 |
 
 ## Models and prices
 
